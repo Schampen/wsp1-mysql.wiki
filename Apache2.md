@@ -7,7 +7,7 @@ Enablade userdir mod
 
     `sudo nano info.php`
 
-    `<?php infophp(); ?>
+    `<?php phpinfo(); ?>
 
 `   `cd etc/apache2/mods-availabe/`
 

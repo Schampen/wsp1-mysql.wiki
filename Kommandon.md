@@ -6,3 +6,8 @@ GIT
 * push
 * pull
 * add FILNAMN
+
+UBUNTU
+* sudo
+* a2enmod
+* sudo service "" start/restart

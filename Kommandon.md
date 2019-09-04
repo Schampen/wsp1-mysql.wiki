@@ -13,7 +13,7 @@ UBUNTU
 * sudo service "" start/restart
 * mysql -u 'username' -p
 
-MYSQL (sluta en rad kod med ;9
+MYSQL (sluta en rad kod med ;)
 * create database
 * use database
 * show tables('tablename'

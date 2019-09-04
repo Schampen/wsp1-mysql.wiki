@@ -16,5 +16,7 @@ UBUNTU
 MYSQL (sluta en rad kod med ;9
 * create database
 * use database
-* show tables
-* create table 'name' (id int unsigned auto_increment, primary key (id)) engine=innodb;
+* show tables('tablename'
+* create table 'name' (id int unsigned auto_increment, primary key (id)) engine=innodb
+* alter table 'name' add body varchar(255) not null
+* describe 'tablename'

@@ -17,3 +17,4 @@ MYSQL (sluta en rad kod med ;9
 * create database
 * use database
 * show tables
+* create table 'name' (id int unsigned auto_increment, primary key (id)) engine=innodb;

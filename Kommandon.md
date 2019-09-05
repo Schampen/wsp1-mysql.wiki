@@ -16,7 +16,10 @@ UBUNTU
 MYSQL (sluta en rad kod med ;)
 * create database
 * use database
-* show tables('tablename'
-* create table 'name' (id int unsigned auto_increment, primary key (id)) engine=innodb
-* alter table 'name' add body varchar(255) not null
-* describe 'tablename'
+* show tables
+* create table name (id int unsigned auto_increment, primary key (id)) engine=innodb
+* alter table name add body varchar(255) not null, add name timestamp null, add name timestamp null
+* describe name
+* insert into name (*) values ("")
+* select * from name
+* drop database name
